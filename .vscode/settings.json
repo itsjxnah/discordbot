@@ -1,3 +1,4 @@
 {
-  "notes.workspaceNotesLocation": ".notes"
+  "notes.workspaceNotesLocation": ".notes",
+  "python.terminal.useEnvFile": true
 }
